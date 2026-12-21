@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- upstream projects CharaROM replaces or does not ship -->
+  <remove-project name="crdroidandroid/android" />
+  <remove-project name="crdroidandroid/android_bootable_recovery" />
+  <remove-project name="crdroidandroid/android_build" />
+  <remove-project name="crdroidandroid/android_build_soong" />
+  <remove-project name="crdroidandroid/android_device_crdroid_sepolicy" />
+  <remove-project name="crdroidandroid/android_frameworks_av" />
+  <remove-project name="crdroidandroid/android_frameworks_base" />
+  <remove-project name="crdroidandroid/android_hardware_interfaces" />
+  <remove-project name="crdroidandroid/android_lineage-sdk" />
+  <remove-project name="crdroidandroid/android_packages_apps_ColumbusService" />
+  <remove-project name="crdroidandroid/android_packages_apps_crDroidSettings" />
+  <remove-project name="crdroidandroid/android_packages_apps_Launcher3" />
+  <remove-project name="crdroidandroid/android_packages_apps_LineageParts" />
+  <remove-project name="crdroidandroid/android_packages_apps_Matlog" />
+  <remove-project name="crdroidandroid/android_packages_apps_Settings" />
+  <remove-project name="crdroidandroid/android_packages_apps_SettingsIntelligence" />
+  <remove-project name="crdroidandroid/android_packages_apps_SetupWizard" />
+  <remove-project name="crdroidandroid/android_packages_apps_ThemePicker" />
+  <remove-project name="crdroidandroid/android_packages_apps_Updater" />
+  <remove-project name="crdroidandroid/android_packages_apps_WallpaperPicker2" />
+  <remove-project name="crdroidandroid/android_packages_inputmethods_LatinIME" />
+  <remove-project name="crdroidandroid/android_packages_modules_Bluetooth" />
+  <remove-project name="crdroidandroid/android_packages_modules_Connectivity" />
+  <remove-project name="crdroidandroid/android_packages_modules_Permission" />
+  <remove-project name="crdroidandroid/android_packages_modules_Wifi" />
+  <remove-project name="crdroidandroid/android_system_core" />
+  <remove-project name="crdroidandroid/android_system_fs_fs_mgr" />
+  <remove-project name="crdroidandroid/android_system_sepolicy" />
+  <remove-project name="crdroidandroid/android_system_update_engine" />
+  <remove-project name="crdroidandroid/android_system_vold" />
+  <remove-project name="crdroidandroid/android_vendor_addons" />
+  <remove-project name="crdroidandroid/android_vendor_crdroid" />
+  <remove-project name="crdroidandroid/android_vendor_crDroidOTA" />
+  <remove-project name="LineageOS/android_external_conscrypt" />
+  <remove-project name="LineageOS/android_external_tinyalsa" />
+  <remove-project name="LineageOS/android_external_wpa_supplicant_8" />
+  <remove-project name="LineageOS/android_packages_apps_AudioFX" />
+  <remove-project name="LineageOS/android_packages_apps_CellBroadcastReceiver" />
+  <remove-project name="LineageOS/android_packages_apps_EmergencyInfo" />
+  <remove-project name="LineageOS/android_packages_apps_Twelve" />
+  <remove-project name="LineageOS/android_packages_modules_Nfc" />
+  <remove-project name="LineageOS/android_system_ca-certificates" />
+  <remove-project name="LineageOS/android_system_netd" />
+  <remove-project name="LineageOS/android_vendor_qcom_opensource_audio_mcs" />
+  <remove-project name="LineageOS/android_vendor_st_opensource_keymaster" />
+  <remove-project name="platform/packages/apps/PrivateSpace" />
+  <remove-project name="platform/packages/modules/CaptivePortalLogin" />
+
+</manifest>

@@ -1104,4 +1104,6 @@
 
   <include name="snippets/crdroid.xml" />
   <include name="snippets/lineage.xml" />
+  <include name="snippets/chararom_removes.xml" />
+  <include name="snippets/chararom.xml" />
 </manifest>
